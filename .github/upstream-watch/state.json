@@ -6,7 +6,7 @@
   },
   "affaan-m/ECC": {
     "branch": "main",
-    "sha": "59a99d669f5466d99d5be8b6fce8c5f2677766d0",
+    "sha": "7959e91ab49718f7e82f63915193404b93ea316a",
     "note": "global rules cherry-picked manually per SKILL_REGISTRY.md (frozen policy, not vendored in this repo)"
   }
 }
